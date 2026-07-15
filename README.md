@@ -46,11 +46,9 @@ Deliberately German, because its readers are.
 ## Tested on the author first
 
 A tool that measures honesty is worth nothing until it has been pointed at the
-person who wrote it. Every one of these was — and the false claims they turned up
-in my own repositories are written down, with the true value and the fix commit
-for each, in
-**[A record of my own lies](https://github.com/Wasserpuncher/a-record-of-my-own-lies)**.
-That page is the reason to trust this one.
+person who wrote it. Every one of these was, before it was pointed at anyone
+else — the false claims its author had shipped in his own repositories are what
+it was built to catch.
 
 ## License
 
