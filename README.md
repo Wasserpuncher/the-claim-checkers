@@ -35,7 +35,17 @@ because the law it checks is.
 
 **[quote-check](https://github.com/Wasserpuncher/quote-check)** — Binds a
 quotation to a source it can be checked against, and fails when a quote is
-attributed to someone who cannot be shown to have said it. *(In progress.)*
+attributed to someone who cannot be shown to have said it.
+
+**[badge-check](https://github.com/Wasserpuncher/badge-check)** — Checks that the
+badges in your README point at *this* repository and tell the truth: it fails when
+a badge names a placeholder account, a workflow that does not exist, or renders
+*passing* over a build that is actually red.
+
+**[clean-room-check](https://github.com/Wasserpuncher/clean-room-check)** — Runs
+your README's install steps from zero in a fresh container, with nothing
+preinstalled, and fails when the documented flow does not actually work. It covers
+the one line readme-check deliberately skips: the install.
 
 **[Layer 8](https://layer8.kaipfstr.de)** — An encyclopedia of real computer,
 phone and network faults whose build runs linters over its own content and aborts
