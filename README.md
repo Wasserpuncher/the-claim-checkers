@@ -51,7 +51,6 @@ the one line readme-check deliberately skips: the install.
 phone and network faults whose build runs linters over its own content and aborts
 when a claim is unbacked — a command that would not work, a fix nothing supports.
 Deliberately German, because its readers are.
-([source](https://github.com/Wasserpuncher/Layer-8))
 
 ## Tested on the author first
 
