@@ -42,6 +42,16 @@ badges in your README point at *this* repository and tell the truth: it fails wh
 a badge names a placeholder account, a workflow that does not exist, or renders
 *passing* over a build that is actually red.
 
+**[ci-alibi](https://github.com/Wasserpuncher/ci-alibi)** — Every tool above runs
+in CI, which makes the green check mark the claim they all rest on. This checks
+*that*: it finds the steps a workflow is structurally incapable of failing on,
+and it does not read the script — it runs it under the exact shell GitHub would
+use, with one command made to fail, and reads the exit code. The case nobody
+believes: GitHub's implicit default is `bash -e` **without** `pipefail`, so
+`pytest | tee log.txt` is green however the tests went.
+[Measured over the 500 most-starred repositories](https://github.com/Wasserpuncher/ci-alibi-field-report):
+535 findings looked problematic, and reading the strongest by hand left **one**.
+
 **[clean-room-check](https://github.com/Wasserpuncher/clean-room-check)** — Runs
 your README's install steps from zero in a fresh container, with nothing
 preinstalled, and fails when the documented flow does not actually work. It covers
