@@ -52,6 +52,16 @@ believes: GitHub's implicit default is `bash -e` **without** `pipefail`, so
 [Measured over the 500 most-starred repositories](https://github.com/Wasserpuncher/ci-alibi-field-report):
 535 findings looked problematic, and reading the strongest by hand left **one**.
 
+**[skip-check](https://github.com/Wasserpuncher/skip-check)** — The other half
+of `ci-alibi`: that one asks whether a failure would be noticed, this one asks
+whether the check ran at all. `pytest` prints `284 passed, 12 skipped` and goes
+green; a skip is a claim — *this test does not apply here* — and nothing in that
+run checks it. It reads the skip conditions out of the suite and the
+environments out of `.github/workflows`, and reports the tests whose condition
+holds in *every* environment the project runs. Its own test suite runs pytest
+over 20 fixture tests and requires its verdict to match what pytest actually
+did, test for test.
+
 **[clean-room-check](https://github.com/Wasserpuncher/clean-room-check)** — Runs
 your README's install steps from zero in a fresh container, with nothing
 preinstalled, and fails when the documented flow does not actually work. It covers
